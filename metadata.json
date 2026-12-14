@@ -1,0 +1,6 @@
+{
+  "name": "Bali Konstruksi",
+  "description": "Platform layanan jasa konstruksi on-demand wilayah Provinsi Bali dengan arsitektur React Native Expo, skema database Supabase, sistem desain arsitektur Bali modern, dan simulasi alur Customer-Admin RAB-Tukang.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
